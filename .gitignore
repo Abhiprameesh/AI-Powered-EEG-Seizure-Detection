@@ -32,3 +32,6 @@ Dataset/
 # Local testing and scratch scripts
 scratch/
 test_accuracy.py
+
+# Machine Learning Models
+*.pkl
